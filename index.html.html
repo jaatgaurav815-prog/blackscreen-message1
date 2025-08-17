@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Message</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: black;
+      color: white;
+      font-size: 2rem;
+      font-family: Arial, sans-serif;
+    }
+    #text {
+      opacity: 1;
+      transition: opacity 1s ease-out;
+    }
+  </style>
+</head>
+<body>
+  <div id="text">⚡ This is your secret message ⚡</div>
+
+  <script>
+    // Show text for 5 seconds then fade out
+    setTimeout(() => {
+      document.getElementById("text").style.opacity = "0";
+    }, 5000); // 5 seconds
+
+    // Optional: redirect after 6 seconds
+    setTimeout(() => {
+      window.location.href = "https://google.com"; 
+    }, 6000);
+  </script>
+</body>
+</html>
